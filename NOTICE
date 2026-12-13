@@ -1,0 +1,17 @@
+JSP-000196 / Erdős problem 212 — Lean 4 formalization
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It depends on, and does not redistribute, the Lean library of OpenAI's mathematics release
+(https://github.com/openai/math, Apache-2.0), fetched at commit
+0a7d702ba75db81ba09de7600adeefcd637588c1 by scripts/fetch_openai.py.
+
+A small number of lemmas (about 190 lines in JSP196/LeafP1SNC.lean, JSP196/LeafP1Big.lean and
+JSP196/LeafBranch.lean, marked "Copy of ..." / "From ..." in the source) are copied, with minor
+adaptations, from two modules of that library which lie outside the import closure used here:
+OAI/NumberTheory/Transcendence/Geo/Smooth/Polynomial.lean and
+OAI/NumberTheory/Transcendence/Geo/Ideal/Vanishing.lean. Copyright in those lemmas remains with
+OpenAI; they are used under the Apache License, Version 2.0.
+
+The target statement is the negation of `Erdos212.erdos_212` from Formal Conjectures
+(https://github.com/google-deepmind/formal-conjectures, Apache-2.0).
