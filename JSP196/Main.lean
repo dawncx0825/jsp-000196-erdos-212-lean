@@ -1,5 +1,11 @@
-import JSP196.Elementary
-import JSP196.Chain
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.Elementary
+public import JSP196.Chain
+
+@[expose] public section
 
 /-!
 # Erdős problem 212 (JSP-000196)

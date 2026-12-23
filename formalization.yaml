@@ -1,0 +1,72 @@
+version: v0.4
+project:
+  name: The Erdős–Ulam problem on rational distances in the plane
+  description: >
+    No dense subset of the Euclidean plane has rational distance between every
+    pair of distinct points. Six anchors in a putative set give a double cover
+    of a product of projective lines. A resolution and a logarithmic
+    ramification formula establish general type. Strong Bombieri–Lang then
+    rules out the required density of rational points.
+  authors:
+  - Xiru An
+  responsible_maintainers:
+  - Xiru An
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.MG
+  - math.NT
+sources:
+- title: Planar distances in finitely generated fields
+  authors:
+  - Peilin Liu
+  type: other
+  id: https://github.com/TheJustinSunPrize/awards/pull/5769
+  relationship: formalizes
+  note: The proof follows the six-anchor reduction. It verifies general type using an abstract resolution.
+- title: Vojta's conjecture and strong Bombieri–Lang
+  authors:
+  - OpenAI
+  type: other
+  id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+  relationship: background
+  note: Theorem C(i) supplies the arithmetic input over finitely generated fields of characteristic zero.
+- title: Erdős problem 212
+  id: https://www.erdosproblems.com/212
+  type: other
+  relationship: background
+  note: The implication from Bombieri–Lang goes back to Terence Tao and J. Shaffaf.
+related_formalizations:
+- id: https://github.com/dawncx0825/jsp-000196-erdos-212-lean/tree/fb16a5ccc159faad1444191414e7dc13c8e8871a
+  relationship: adapts
+  note: This is a Lean 4.35 port of the same proof with separate comparison modules.
+- id: https://github.com/google-deepmind/formal-conjectures/blob/e1e1fae55a4ea3ea3f9b70491b2871609ee4dc88/FormalConjectures/ErdosProblems/212.lean
+  relationship: adapts
+  note: The statement is the negation of the original existential question.
+- id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI
+  relationship: builds-on
+  note: The project includes the full import closure of the OpenAI Lean results used here with compatibility edits.
+- id: https://github.com/evnsnclr/buchi-palomar/tree/5f6213112b622792737e36867e7dee6a5a464d6f/OAI
+  relationship: builds-on
+  note: Four compatibility edits by Evan Sinclair Smith are retained in the OpenAI source tree.
+- id: https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000062
+  relationship: other
+  note: Another formalization of the same problem exists. The present proof uses the strong Bombieri–Lang theorem directly. No priority claim is made.
+automation:
+  methods:
+  - method: agent
+    framework: Claude Code
+    tool_setup: Claude assisted with the original Lean formalization under the direction of Xiru An.
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Codex assisted with the Lean 4.35 port, module interfaces and comparison.
+review:
+  status: No independent human review of this port is claimed.
+alignment:
+  namespace: StatementReview
+  statements:
+  - source: Erdős 212
+    lean: StatementReview.solve212
+    module: Answer
+    status: proved
+    note: The plane is represented by the complex numbers with their Euclidean metric. Pairwise quantifies over distinct points only. Rationality means membership in the image of the rationals in the reals.

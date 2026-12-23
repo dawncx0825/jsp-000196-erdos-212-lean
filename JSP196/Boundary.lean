@@ -1,4 +1,10 @@
-import JSP196.LeafP1Big
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.LeafP1Big
+
+@[expose] public section
 
 namespace JSP196
 

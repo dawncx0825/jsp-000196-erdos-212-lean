@@ -1,6 +1,6 @@
 name = "jsp196"
 version = "0.1.0"
-defaultTargets = ["JSP196", "Audit"]
+defaultTargets = ["Question", "Answer"]
 
 [leanOptions]
 autoImplicit = false
@@ -8,18 +8,20 @@ autoImplicit = false
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+rev = "v4.35.0"
 
-# OpenAI's Lean library (github.com/openai/math, directory `lean/`), fetched at a pinned commit
-# into `oai_lean/` by `scripts/fetch_openai.py`. Only the modules needed here are fetched.
 [[lean_lib]]
 name = "OAI"
-srcDir = "oai_lean"
 
 [[lean_lib]]
 name = "JSP196"
-globs = ["JSP196.+"]
 
 [[lean_lib]]
 name = "Audit"
 globs = ["Audit.+"]
+
+[[lean_lib]]
+name = "Question"
+
+[[lean_lib]]
+name = "Answer"

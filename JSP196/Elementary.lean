@@ -1,4 +1,10 @@
-import Mathlib
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Erdős problem 212: the elementary half

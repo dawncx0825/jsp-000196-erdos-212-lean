@@ -1,4 +1,10 @@
-import JSP196.LeafChart
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.LeafChart
+
+@[expose] public section
 
 namespace JSP196
 

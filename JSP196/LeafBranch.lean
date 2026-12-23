@@ -1,4 +1,10 @@
-import JSP196.Branch
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.Branch
+
+@[expose] public section
 
 namespace JSP196
 
@@ -305,8 +311,8 @@ theorem Surf.branch_fn_square [CharZero K] (hf6 : f.natDegree = 6) (hg6 : g.natD
         (boundaryIdeal (P1.zeros f)).comap (pullback.fst _ _ : Q K ⟶ ProjectiveLine (Sp K)) := by
     rw [Q.bdry, Set.union_comm, (hsg.baseChange sq).boundaryIdeal_comp hsf,
       hsg.boundaryIdeal_baseChange sq]
-  have hspan : Ideal.span {(r ≫ Surf.ρbar f g).rawMap
-      (boundarySection (geomProj (Q.π K) ⁻¹' Q.bdry f g)) y} = Ideal.span {eg * ef} := by
+  have hspan : Ideal.span {((r ≫ Surf.ρbar f g).rawMap
+      (boundarySection (geomProj (Q.π K) ⁻¹' Q.bdry f g)) y)} = Ideal.span {eg * ef} := by
     rw [← h1, ← eval_ptOs, ← eval_pt, e1, ← eval_pt, e4, eval_mul, ← eval_pt, ← eval_pt]
     change (boundaryIdeal (P1.zeros g)).eval
         ((pullback.snd _ _ : Q K ⟶ ProjectiveLine (Sp K)).pt Pq) *

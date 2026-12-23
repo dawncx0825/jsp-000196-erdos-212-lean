@@ -1,5 +1,13 @@
-import JSP196.LeafP1SNC
-import OAI.NumberTheory.Vojta.Geometry.LineBundle.SectionOperations
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import OAI.NumberTheory.Transcendence.Geo.Smooth.Reduced
+public import OAI.NumberTheory.Vojta.Geometry.Logarithmic.LocalFormula
+public import JSP196.LeafP1SNC
+public import OAI.NumberTheory.Vojta.Geometry.LineBundle.SectionOperations
+
+@[expose] public section
 
 /-!
 # Leaf: bigness of `(K + D)² - D` on the projective line

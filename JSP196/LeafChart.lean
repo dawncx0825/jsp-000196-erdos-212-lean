@@ -1,4 +1,10 @@
-import JSP196.LeafDominant
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.LeafDominant
+
+@[expose] public section
 
 namespace JSP196
 

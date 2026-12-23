@@ -1,4 +1,11 @@
-import JSP196.Surface
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import OAI.NumberTheory.Transcendence.Geo.Ideal.HasGenerator
+public import JSP196.Surface
+
+@[expose] public section
 
 namespace JSP196
 

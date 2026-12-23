@@ -1,4 +1,11 @@
-import JSP196.Affine
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import Mathlib.RingTheory.Etale.StandardEtale
+public import JSP196.Affine
+
+@[expose] public section
 
 namespace JSP196
 

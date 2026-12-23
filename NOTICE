@@ -1,10 +1,23 @@
-JSP-000196 / Erdős problem 212 — Lean 4 formalization
+JSP-000196 / Erdős problem 212 — Lean 4.35 port
 
-This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+This project ports Xiru An's Lean development under Apache-2.0
+https://github.com/dawncx0825/jsp-000196-erdos-212-lean/tree/fb16a5ccc159faad1444191414e7dc13c8e8871a
+Ported files in JSP196/ and Audit/ now use module headers and public interfaces.
+The port also adds direct imports, parenthesizes a singleton expression in
+LeafBranch.lean and checks Lean's exported axiom information in Audit/.
+The comparison modules adapt a statement by The Formal Conjectures Authors.
 
-It depends on, and does not redistribute, the Lean library of OpenAI's mathematics release
-(https://github.com/openai/math, Apache-2.0), fetched at commit
-0a7d702ba75db81ba09de7600adeefcd637588c1 by scripts/fetch_openai.py.
+OAI/ redistributes the modules needed from OpenAI's Lean mathematics library,
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI
+under the Apache License, Version 2.0 (see LICENSE). The manifest in scripts/
+identifies the original Git blobs and files modified for Lean 4.35.
+
+Four files under OAI/NumberTheory/Transcendence/ incorporate compatibility
+changes by Evan Sinclair Smith, Copyright 2026 Evan Sinclair Smith, Apache-2.0.
+Shared/Batcher.lean, Arith/Place/Value.lean, Tensor/Diagonal/HostCargo.lean
+and Schanuel/TensorHeight/Weights.lean are from
+https://github.com/evnsnclr/buchi-palomar/tree/5f6213112b622792737e36867e7dee6a5a464d6f/OAI
+See licenses/OAI-Port-NOTICE.txt.
 
 A small number of lemmas (about 190 lines in JSP196/LeafP1SNC.lean, JSP196/LeafP1Big.lean and
 JSP196/LeafBranch.lean, marked "Copy of ..." / "From ..." in the source) are copied, with minor

@@ -1,8 +1,13 @@
-import Audit.Statement
-import JSP196.Main
+module
+
+-- Ported to the Lean 4.35 module system.
+public import Audit.Statement
+public import Answer
+
+@[expose] public section
 
 /-- The submitted theorem answers the Formal Conjectures question in the negative. -/
-example : ¬ Audit.erdos_212 := JSP196.erdos_212_neg
+example : ¬ Audit.erdos_212 := StatementReview.solve212
 
 /-- …and the plainly worded question as well. -/
 theorem Audit.not_erdos_212_plain : ¬ Audit.erdos_212_plain := by

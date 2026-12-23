@@ -1,4 +1,9 @@
-import Mathlib
+module
+
+-- Ported to the Lean 4.35 module system.
+public import Mathlib
+
+@[expose] public section
 
 /-!
 Independent statement of the target, written from the original problem (erdosproblems.com/212:

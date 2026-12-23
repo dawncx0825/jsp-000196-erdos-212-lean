@@ -1,4 +1,10 @@
-import JSP196.LeafImmersion
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.LeafImmersion
+
+@[expose] public section
 
 namespace JSP196
 

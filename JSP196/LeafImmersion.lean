@@ -1,4 +1,10 @@
-import JSP196.Base
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import JSP196.Base
+
+@[expose] public section
 
 namespace JSP196
 

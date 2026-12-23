@@ -1,4 +1,11 @@
-import JSP196.LeafEtale
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import OAI.NumberTheory.Vojta.Geometry.Birational.Hartogs
+public import JSP196.LeafEtale
+
+@[expose] public section
 
 namespace JSP196
 

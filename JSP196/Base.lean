@@ -1,17 +1,23 @@
-import Mathlib.Algebra.Polynomial.SpecificDegree
-import Mathlib.FieldTheory.RatFunc.AsPolynomial
-import Mathlib.RingTheory.TensorProduct.MvPolynomial
-import OAI.NumberTheory.Vojta.Main
-import OAI.NumberTheory.Vojta.Comparison.GeneralType
-import OAI.NumberTheory.Vojta.Geometry.Logarithmic.Discrepancy
-import OAI.NumberTheory.Vojta.Geometry.Logarithmic.AffineChart
-import OAI.NumberTheory.Vojta.Geometry.LineBundle.Big
-import OAI.NumberTheory.Vojta.Geometry.Birational.Existence
-import OAI.NumberTheory.Vojta.Geometry.Birational.BigPullback
-import OAI.NumberTheory.Vojta.Geometry.Scheme.Image
-import OAI.NumberTheory.Vojta.Geometry.Scheme.GeometricIntegrality
-import OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.Rdim
-import OAI.NumberTheory.Transcendence.Geo.Proj.Dimension
+module
+
+-- Ported to the Lean 4.35 module system.
+
+public import Mathlib.Algebra.Polynomial.SpecificDegree
+public import Mathlib.FieldTheory.RatFunc.AsPolynomial
+public import Mathlib.RingTheory.TensorProduct.MvPolynomial
+public import OAI.NumberTheory.Vojta.Main
+public import OAI.NumberTheory.Vojta.Comparison.GeneralType
+public import OAI.NumberTheory.Vojta.Geometry.Logarithmic.Discrepancy
+public import OAI.NumberTheory.Vojta.Geometry.Logarithmic.AffineChart
+public import OAI.NumberTheory.Vojta.Geometry.LineBundle.Big
+public import OAI.NumberTheory.Vojta.Geometry.Birational.Existence
+public import OAI.NumberTheory.Vojta.Geometry.Birational.BigPullback
+public import OAI.NumberTheory.Vojta.Geometry.Scheme.Image
+public import OAI.NumberTheory.Vojta.Geometry.Scheme.GeometricIntegrality
+public import OAI.NumberTheory.Transcendence.Deep.ProjectiveLine.Rdim
+public import OAI.NumberTheory.Transcendence.Geo.Proj.Dimension
+
+@[expose] public section
 
 /-!
 # JSP-000196 (Erdős 212): the geometric half
