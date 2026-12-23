@@ -5,7 +5,7 @@ Adapted from FormalConjectures/ErdosProblems/212.lean by negating the existence 
 -/
 module
 
-public import Mathlib.Analysis.Complex.Basic
+public import Mathlib
 
 @[expose] public section
 

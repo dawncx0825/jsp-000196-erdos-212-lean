@@ -46,7 +46,7 @@ expected = set(Path('scripts/openai_modules.txt').read_text().splitlines())
 assert expected == {n for n in seen if n.startswith('OAI.')}
 assert len(expected) == len(blobs)
 assert sum(n.startswith('JSP196.') for n in seen) == 15
-assert deps['Question'] == {'Mathlib.Analysis.Complex.Basic'}
+assert deps['Question'] == {'Mathlib'}
 q = Path('Question.lean').read_text()
 a = Path('Answer.lean').read_text()
 assert q.split('namespace StatementReview')[1].replace('by sorry', 'JSP196.erdos_212_neg').strip() == a.split('namespace StatementReview')[1].split('#print')[0].strip()
